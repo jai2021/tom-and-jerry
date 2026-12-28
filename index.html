@@ -1,13 +1,32 @@
-<!DOCTYPE html><html><head>
-    <script src="p5.js"></script>
-    <script src="p5.dom.min.js"></script>
-    <script src="p5.sound.min.js"></script>
-    <script src="p5.play.js"></script>
-    <link rel="stylesheet" type="text/css" href="style.css">
-    <meta charset="utf-8">
-    
-  </head>
-  <body>
-      <script src="sketch.js"></script>
-  
-</body></html> 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tom &amp; Jerry Chase</title>
+  <script src="p5.js"></script>
+  <script src="p5.dom.min.js"></script>
+  <script src="p5.play.js"></script>
+  <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+  <main class="stage">
+    <header class="stage-header">
+      <h1>Tom &amp; Jerry Chase</h1>
+      <p class="subtitle">Make Jerry tease Tom, then send Tom chasing across the garden.</p>
+    </header>
+
+    <div id="canvas-holder" aria-label="Tom and Jerry interactive garden scene"></div>
+
+    <div class="controls" role="group" aria-label="Game controls">
+      <button type="button" id="btn-tease" class="btn btn-tease">Tease (&#8594;)</button>
+      <button type="button" id="btn-chase" class="btn btn-chase">Chase! (&#8592;)</button>
+      <button type="button" id="btn-reset" class="btn btn-reset">Reset (R)</button>
+    </div>
+
+    <p class="hint">Hold <strong>&#8592;</strong> while chasing to sprint &middot; Press <strong>Space</strong> or <strong>R</strong> to replay</p>
+  </main>
+
+  <script src="sketch.js"></script>
+</body>
+</html>
