@@ -1,10 +1,18 @@
-html, body {
-    margin: 0;
-    padding: 0;
-  }
-  canvas {
-    display: block;
-    padding-left: 250px;
-    /*padding-top:100px;*/
-  }
-  
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #1f3322;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+}
+
+canvas {
+  display: block;
+  border: 3px solid #4a3520;
+  border-radius: 6px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+}
